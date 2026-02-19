@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created by Makercase v3 -->
+
+<svg
+   width="230.21713mm"
+   height="104.379mm"
+   viewBox="-2 -2 230.21713 104.379"
+   version="1.1"
+   id="svg38"
+   sodipodi:docname="Robot_Box_Cutter_A.svg"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs42" />
+  <sodipodi:namedview
+     id="namedview40"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="1.1459965"
+     inkscape:cx="252.18227"
+     inkscape:cy="208.98842"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="1358"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     fit-margin-top="2"
+     fit-margin-left="2"
+     fit-margin-right="2"
+     fit-margin-bottom="2"
+     inkscape:showpageshadow="2"
+     inkscape:deskcolor="#d1d1d1" />
+  <g
+     transform="matrix(1,0,0,-1,23.125,77.210187)"
+     id="g6">
+    <path
+       stroke="#ff0000"
+       stroke-width="0.25"
+       fill="none"
+       d="m 23,25 h -9.5 v -2 h -9 v 2 h -9 v -2 h -9 v 2 H -23 v -2 -9.5 h -2 v -9 h 2 v -9 h -2 v -9 h 2 v -9.5 -2 h 9.5 v 2 h 9 v -2 h 9 v 2 h 9 v -2 H 23 v 2 9.5 h 2 v 9 h -2 v 9 h 2 v 9 H 23 V 23 Z"
+       id="path2" />
+  </g>
+  <g
+     transform="matrix(1,0,0,-1,76.125,77.210187)"
+     id="g12">
+    <path
+       stroke="#ff0000"
+       stroke-width="0.25"
+       fill="none"
+       d="m 23,25 h -9.5 v -2 h -9 v 2 h -9 v -2 h -9 v 2 H -23 v -2 -9.5 h -2 v -9 h 2 v -9 h -2 v -9 h 2 v -9.5 -2 h 9.5 v 2 h 9 v -2 h 9 v 2 h 9 v -2 H 23 v 2 9.5 h 2 v 9 h -2 v 9 h 2 v 9 H 23 V 23 Z"
+       id="path8" />
+  </g>
+  <g
+     transform="matrix(1,0,0,-1,23.125,24.210185)"
+     id="g18">
+    <path
+       stroke="#ff0000"
+       stroke-width="0.25"
+       fill="none"
+       d="m 25,25 h -2 -9.5 v -2 h -9 v 2 h -9 v -2 h -9 v 2 h -9.5 -2 v -2 -9.5 h 2 v -9 h -2 v -9 h 2 v -9 h -2 v -9.5 -2 h 2 9.5 v 2 h 9 v -2 h 9 v 2 h 9 v -2 h 9.5 2 v 2 9.5 h -2 v 9 h 2 v 9 h -2 v 9 h 2 V 23 Z"
+       id="path14" />
+  </g>
+  <g
+     transform="matrix(1,0,0,-1,76.125,24.210185)"
+     id="g24">
+    <path
+       stroke="#ff0000"
+       stroke-width="0.25"
+       fill="none"
+       d="m 25,25 h -2 -9.5 v -2 h -9 v 2 h -9 v -2 h -9 v 2 h -9.5 -2 v -2 -9.5 h 2 v -9 h -2 v -9 h 2 v -9 h -2 v -9.5 -2 h 2 9.5 v 2 h 9 v -2 h 9 v 2 h 9 v -2 h 9.5 2 v 2 9.5 h -2 v 9 h 2 v 9 h -2 v 9 h 2 V 23 Z"
+       id="path20" />
+  </g>
+  <g
+     transform="matrix(1,0,0,-1,129.125,77.210187)"
+     id="g30">
+    <path
+       stroke="#ff0000"
+       stroke-width="0.25"
+       fill="none"
+       d="m 13.5,25 h -9 v -2 h -9 v 2 h -9 V 23 H -23 v -9.5 h -2 v -9 h 2 v -9 h -2 v -9 h 2 V -23 h 9.5 v -2 h 9 v 2 h 9 v -2 h 9 v 2 H 23 v 9.5 h 2 v 9 h -2 v 9 h 2 v 9 H 23 V 23 h -9.5 z"
+       id="path26" />
+  </g>
+  <g
+     transform="matrix(1,0,0,-1,128.58717,23.125)"
+     id="g36">
+    <path
+       stroke="#ff0000"
+       stroke-width="0.25"
+       fill="none"
+       d="m 13.5,25 h -9 v -2 h -9 v 2 h -9 V 23 H -23 v -9.5 h -2 v -9 h 2 v -9 h -2 v -9 h 2 V -23 h 9.5 v -2 h 9 v 2 h 9 v -2 h 9 v 2 H 23 v 9.5 h 2 v 9 h -2 v 9 h 2 v 9 H 23 V 23 h -9.5 z"
+       id="path32" />
+  </g>
+  <circle
+     style="fill:none;stroke:#ff0000;stroke-width:0.25;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000"
+     id="path977"
+     cx="193.39809"
+     cy="66.780045"
+     r="34.694038" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="Cuts"
+     style="display:inline"
+     transform="translate(-4.875,-56.789815)">
+    <ellipse
+       style="fill:none;stroke:#000aeb;stroke-width:0.281493;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000"
+       id="path1300"
+       cx="134"
+       cy="134"
+       rx="5.5592532"
+       ry="5.5592542" />
+    <circle
+       style="fill:none;stroke:#000aeb;stroke-width:0.285714;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000"
+       id="path1404"
+       cx="140.33481"
+       cy="134"
+       r="2.8571429" />
+    <rect
+       style="fill:none;stroke:#000aeb;stroke-width:0.25;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000"
+       id="rect1850"
+       width="25"
+       height="15"
+       x="15.5"
+       y="124.75104" />
+    <ellipse
+       style="fill:none;stroke:#000aeb;stroke-width:0.25;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000"
+       id="path1954"
+       cx="133.46217"
+       cy="71.946617"
+       rx="7.4370327"
+       ry="7.4370332" />
+    <circle
+       style="fill:none;stroke:#000aeb;stroke-width:0.25;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000"
+       id="path873"
+       cx="91.126999"
+       cy="89.126999"
+       r="5" />
+    <rect
+       style="fill:none;stroke:#0000ff;stroke-width:0.217684;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000"
+       id="rect1171"
+       width="3.3823156"
+       height="8.7823162"
+       x="44.113842"
+       y="87.231476" />
+    <rect
+       style="fill:none;stroke:#0000ff;stroke-width:0.25;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000"
+       id="rect2251"
+       width="5"
+       height="3"
+       x="93.276237"
+       y="149.38712" />
+    <ellipse
+       style="fill:none;stroke:#0000ff;stroke-width:0.25;stop-color:#000000"
+       id="path870"
+       cx="198.27309"
+       cy="123.56986"
+       rx="1.7315717"
+       ry="1.5006955" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.109249"
+       id="rect1"
+       width="0.39075172"
+       height="0.39075148"
+       x="2.9296246"
+       y="158.72343" />
+  </g>
+</svg>
