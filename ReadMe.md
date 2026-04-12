@@ -22,9 +22,11 @@ The full list of components is:
 * OLED 128x64 display with an SSD1306 controller and I^2^C interface
 * Sound Sensor Module
 * TTP223 Touch Sensor
-* Adjustable Xl6009 Boost Regulator
+* Adjustable ~~XL6009~~ MT3608 Boost Regulator
 * Li-ion battery
 * A two-pole three-throw (DP3T) switch (or you can use two normal SPDT switches, as I did). 
+
+At first I used a XL6009 boot regulator to convert the battery voltage to 5V. It worked for a time, but later outputted more than 30V, damaging the servo. It was replace by a MT3608 booster regulator. I tried to power the booster from the 3.3V output of the XIAO, but it could not power the servo.
 
 Using the two power switches:
 
@@ -33,11 +35,11 @@ Using the two power switches:
 
 *The content of the Hardware directory is a guideline for the connections, not a precise schematic.*
 
-The Fitizing was used to generate the MiniRobo_bb.png. Due to component issues, this image was manually edited later. Some points of notice:
+Fitizing was originally used to generate the MiniRobo_bb.png. Due to component issues, this image was manually edited later. Some points of notice:
 
 * The XIAO part does not have the connections for the battery.
 * The battery part has a very poor choice of connection points.
-* The pinout of the display does not match the one I use.
+* The pinout of the display does not match the one I used.
 
 So take the time to check your particular components and adjust the wiring accordingly.
 

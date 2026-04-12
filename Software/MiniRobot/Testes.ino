@@ -32,6 +32,7 @@ void doTest() {
 // Test sound detector
 void testSound() {
   int sound = digitalRead(SOUND_PIN);
+  int newSound;
  
   display.clearDisplay();
   display.fillCircle(64, 32, 20, (sound == SOUND_OFF) ? SSD1306_BLACK : SSD1306_WHITE); 
@@ -40,12 +41,13 @@ void testSound() {
 
   // Do test until touch sensor pressed
   while (digitalRead(TOUCH_PIN) == TOUCH_OFF) {
-    delay(100);
-    if (sound != digitalRead(SOUND_PIN)) {
-      sound = digitalRead(SOUND_PIN);
+    newSound = digitalRead(SOUND_PIN);
+    if (sound != newSound) {
+      sound = newSound;
       display.fillCircle(64, 32, 20, (sound == SOUND_OFF) ? SSD1306_BLACK : SSD1306_WHITE); 
       display.drawCircle(64, 32, 20, SSD1306_WHITE); 
       display.display();
+      delay(500);
     }
   }
 

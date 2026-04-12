@@ -87,10 +87,11 @@ void loopRobot() {
   
   if (digitalRead(SOUND_PIN) == SOUND_ON) { 
     moveAndShake();
+    delay(1000);
     lastActionTime = millis();
   }
   
-  if (digitalRead(TOUCH_PIN) == HIGH) {
+  if (digitalRead(TOUCH_PIN) == TOUCH_ON) {
     happy();
     lastActionTime = millis(); 
   }
